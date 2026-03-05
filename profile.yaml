@@ -1,0 +1,274 @@
+meta:
+  last_updated: "2026-03-05"
+  version: "1.3"
+
+identity:
+  name: "Erhan Yaşar"
+  location: "Kadıköy, Istanbul, Turkey"
+  email: "mail@erhanyasar.com.tr"
+  website: "https://erhanyasar.com.tr"
+  phone: "+90 (533) 494 0 400"
+  headline: "Senior Frontend Architect | Building Scalable Platforms | Teaching Next Gen Devs | Community Lead"
+  positioning: "Frontend Systems Architect"
+
+summary:
+  short: >
+    I'm a Frontend Systems Architect with 10+ years building scalable,
+    product-driven web platforms — specializing in React and Next.js ecosystems,
+    with a consistent focus on architecture that teams can actually maintain and
+    grow. I've contributed to 150% ARR growth ($1M → $2.5M) as sole engineer
+    across 5 micro-frontends, and led architecture, hiring, and delivery as
+    Frontend Lead on an iGaming platform that reached 150K+ users and ~$1B in
+    wagering volume. Beyond writing code, I design systems: the structures,
+    patterns, and team dynamics that let products scale without accumulating
+    invisible technical debt. I also lecture in Information Technology at
+    university level, mentor engineers directly, and advise 32 early-stage
+    startups — because growing developers is as engaging to me as growing
+    products. Currently co-founding Compunart and open to senior roles where
+    technical depth, product thinking, and people development are valued equally.
+
+  long: >
+    I'm a Frontend Systems Architect focused on building scalable, product-driven
+    web platforms and the teams that maintain them. Over 10+ years I've worked
+    across product teams designing frontend systems — owning architecture
+    decisions end-to-end, from system design and hiring to long-term
+    maintainability and performance. My work has contributed to 150% ARR growth
+    ($1M → $2.5M) as sole frontend engineer across 5 micro-frontends, and to a
+    platform reaching 150K+ users and ~$1B in wagering volume as Frontend Lead.
+
+    Beyond engineering, I lecture in Information Technology at SBM Istanbul —
+    delivering undergraduate modules in Information Systems Management, Server
+    Management & Virtualisation, and Interactive 3D Applications. My focus is
+    helping students connect academic knowledge with real-world software
+    engineering. My MSc thesis on cognitive friction in mobile e-commerce
+    reflects a career-long interest in the intersection of systems and UX.
+
+    I'm active in the startup and developer ecosystem: directly mentored 6
+    engineers, taught 60+ students, and supported 32 early-stage startups
+    through accelerator programs and community events. I founded and lead the
+    GitLab Istanbul community, and contribute to SistersLab and Re:Coded.
+
+    Currently co-founding Compunart, iterating on a developer-focused SaaS MVP.
+    Open to senior frontend roles that value technical depth, product thinking,
+    and mentorship culture.
+
+keywords:
+  architecture:
+    - Micro-frontend Architecture
+    - Frontend Systems Design
+    - Component Architecture
+    - Monorepo
+    - Design Systems
+    - Performance Optimization
+    - UX Design
+    - CI/CD
+  tech_stack:
+    - React
+    - Next.js
+    - TypeScript
+    - tRPC
+    - GraphQL
+    - PostgreSQL
+    - Jest
+    - Playwright
+    - AWS
+    - Vercel
+    - Railway
+    - Socket.io
+    - Expo
+    - Supabase
+
+experience:
+  - company: "Archi's Academy"
+    role: "Software Instructor"
+    start: "2024-08"
+    end: "present"
+    location: "Remote, US"
+    scope: "React instructor, PR reviewer, content creator, 1-on-1 mentor"
+    highlights:
+      - "Teaching React to professional developers covering component architecture, hooks, and production patterns"
+      - "Reviewing PRs to reinforce production-quality standards and accelerate skill development"
+      - "Conducting 1-on-1 mentorship sessions tailored to individual gaps and career goals"
+
+  - company: "Compunart"
+    role: "Technical Co-Founder"
+    start: "2024-02"
+    end: "present"
+    location: "Remote"
+    scope: "Developer-focused SaaS MVP — tRPC, Next.js, Expo, Supabase, Jest, Playwright"
+    highlights:
+      - "Architecting and iterating on a developer-focused SaaS MVP using tRPC, Next.js, Expo, Supabase, Jest, and Playwright"
+      - "Building structured educational content on Next.js, React, Node.js, and TypeScript across skill levels"
+      - "Selected for Startup Wise Guys Founders Club accelerator — Cohort 14 (2025)"
+
+  - company: "Acunmedya Akademi"
+    role: "Software Instructor"
+    start: "2024-05"
+    end: "2024-09"
+    location: "Hybrid, TR"
+    scope: "Bootcamp instructor — 19 students"
+    highlights:
+      - "Delivered full frontend curriculum to 19 students covering ES6, TypeScript, React, Redux, Next.js, PostgreSQL, and Supabase"
+      - "Designed project-based exercises bridging theoretical concepts with industry-standard development patterns"
+
+  - company: "Palwise AI"
+    role: "Technical Co-Founder"
+    start: "2024-04"
+    end: "2024-08"
+    location: "Remote"
+    scope: "AI-driven chatbot platform — Next.js, TypeScript, Prisma, PostgreSQL, GraphQL"
+    highlights:
+      - "Architected AI-driven chatbot platform using Next.js, TypeScript, Prisma, PostgreSQL, and GraphQL"
+      - "Implemented end-to-end test automation with Jest and Playwright from early MVP stage"
+      - "Exited after project stalled due to misaligned team commitment"
+
+  - company: "Stealth Startup"
+    role: "Frontend Team Lead"
+    start: "2023-12"
+    end: "2024-04"
+    location: "Remote, UK"
+    industry: "iGaming"
+    platform_scale: "150,000+ users, ~$1B wagering volume"
+    scope: "Led globally distributed frontend team — architecture, hiring, maintenance"
+    highlights:
+      - "Promoted from Senior Developer to Team Lead within 3 months based on technical output and initiative"
+      - "Architected full iGaming frontend from scratch using Next.js, TypeScript, Socket.io, and GraphQL — platform reached 150K+ users and ~$1B in wagering volume"
+      - "Led migration of 4 games (Solid.js, Vue.js, React) into a unified Next.js monolith, improving performance and long-term maintainability"
+      - "Drove 2D and 3D canvas rendering improvements alongside UX refinements across the platform"
+      - "Owned frontend hiring end-to-end — sourced, interviewed, and structured the remote engineering team"
+
+  - company: "Stealth Startup"
+    role: "Senior Frontend Developer"
+    start: "2023-10"
+    end: "2023-12"
+    location: "Remote, UK"
+    industry: "iGaming"
+    scope: "Part-time engagement (20h/week) — legacy React migration to Next.js monolith"
+    highlights:
+      - "Built and onboarded a globally distributed frontend team — interviewed, hired, and mentored remote developers"
+      - "Maintained production React application while concurrently driving architecture migration to Next.js monolith"
+
+  - company: "Intellectsoft"
+    role: "Senior Frontend Developer"
+    start: "2022-04"
+    end: "2022-07"
+    location: "Remote, US"
+    scope: "Full-time — React, TypeScript, MobX"
+    highlights:
+      - "Delivered production-level React and TypeScript features with MobX state management in a full-time capacity"
+
+  - company: "Bilişim Eğitim Merkezi"
+    role: "Software Instructor"
+    start: "2021-11"
+    end: "2022-04"
+    location: "On-site, TR"
+    scope: "Full-stack bootcamp instructor — 15 students"
+    highlights:
+      - "Delivered full-stack curriculum to 15 students covering Scrum, HTML/CSS, JavaScript, React, React Native, and SQL"
+      - "Guided students from fundamentals to production-ready development practices"
+
+  - company: "Testimonial Tree"
+    role: "Senior Frontend Developer"
+    start: "2021-06"
+    end: "2023-02"
+    location: "Remote, US"
+    platform_scale: "180,000+ real estate professionals"
+    scope: "Sole frontend developer — 5 micro-frontend apps (Next.js, React, TypeScript, AWS)"
+    highlights:
+      - "Contributed to 150% ARR growth ($1M → $2.5M) as sole frontend developer on a platform serving 180,000+ professionals"
+      - "Migrated legacy monolith into 5 independent micro-frontends using Next.js, React, TypeScript, AWS, Tailwind, MUI, and Sentry"
+      - "Migrated CI/CD pipelines from GitHub Actions to GitLab CI/CD, improving pipeline reliability and team visibility"
+      - "Evaluated emerging technologies including web3 through targeted POCs to assess project fit"
+      - "Provided technical customer support, triaging production tickets using C# and SQL"
+
+  - company: "Devtagon"
+    role: "Frontend Architect"
+    start: "2020-08"
+    end: "2021-03"
+    location: "Hybrid, TR"
+    scope: "Greenfield — digitizing major tourism provider operations"
+    highlights:
+      - "Designed and built a 3-part system from scratch: Central Reservation System for call centers, Extranet for partner management, and embeddable booking widget for client websites"
+      - "Built a self-contained JavaScript booking module enabling search, reservations, and online payment integration on any third-party website"
+      - "Led full frontend development using React, Redux, Reactstrap, and Hooks"
+      - "Mentored junior developers, establishing code review practices and quality standards across the team"
+
+  - company: "Related Digital"
+    role: "Frontend Developer"
+    start: "2017-10"
+    end: "2018-10"
+    location: "On-site, TR"
+    scope: "Euro Message (marketing platform) & Visilabs (analytics) — AngularJS, Gulp, Bootstrap, Highcharts"
+    highlights:
+      - "Developed and maintained Euro Message (marketing) and Visilabs (analytics) platforms using AngularJS, Gulp, Bootstrap, Highcharts, and SCSS"
+      - "Drove UI/UX improvements by analyzing user feedback and product analytics data"
+      - "Stepped up as Scrum Master for a 13-person team while maintaining full development responsibilities"
+      - "Mentored interns and supported onboarding of new team members"
+
+  - company: "Arete Consulting"
+    role: "Frontend Web Developer"
+    start: "2016-06"
+    end: "2017-06"
+    location: "On-site, TR"
+    scope: "Enterprise web app & mobile interfaces for cloud SAP system"
+    highlights:
+      - "Built and maintained enterprise web app and mobile UI for a cloud SAP system using HTML5, CSS3, JavaScript, and Bootstrap"
+      - "Converted web application to a hybrid mobile app using Cordova, Webpack, and Browserify"
+      - "Developed on-demand apps integrating WebRTC for real-time communication, Tesseract for OCR, and Node.js/PHP backends"
+
+  - company: "Freelancer"
+    role: "Frontend Developer"
+    start: "2014-07"
+    end: "2016-06"
+    location: "Hybrid, TR"
+    highlights:
+      - "Rebuilt IoT control interface (ZET KNX Server) from jQuery Mobile to Ionic, improving mobile usability"
+      - "Designed and maintained corporate websites using WordPress for multiple clients"
+      - "Created visual identity and digital content for international luxury brands (Stefano Ricci, Zilli, Berluti, Brioni)"
+      - "Built interactive data visualizations using Processing and D3.js"
+
+  - company: "Turkish Naval Forces"
+    role: "Navy Officer"
+    start: "2007-09"
+    end: "2013-12"
+    location: "On-site, TR"
+    scope: "5 of 6.5 years at sea — UN & NATO missions"
+    highlights:
+      - "Led teams of up to 25 direct reports and 200+ personnel in operational and mission-critical contexts"
+      - "Served 5 of 6.5 years at sea across 4 distinct roles, including UN and NATO operations"
+      - "Received Fleet Commanding Officer and TCG YILDIRIM CO Appreciations three times (2010–2011)"
+
+education:
+  - degree: "MSc in Computational Art & Design"
+    institution: "Mimar Sinan University of Fine Arts"
+    year: 2020
+    thesis: "Measuring Cognitive Friction on Mobile E-Commerce Applications"
+  - degree: "BEng in Computer Engineering"
+    institution: "Naval Academy"
+    year: 2007
+
+mentorship:
+  students_lectured: 60
+  engineers_mentored: 6
+  startups_mentored: 32
+
+community:
+  - role: "Founder & Community Lead"
+    org: "GitLab Istanbul"
+    period: "2021 - present"
+  - role: "Mentor"
+    org: "Tech Istanbul (Accelerator)"
+    period: "2024 - present"
+
+recognition:
+  - "Startup Wise Guys | Founders Club — Cohort 14 (Accelerator, 2025)"
+  - "Speaker: Tech Summit, University of Turkish Aeronautical Association — Next.js (2023)"
+  - "Promoted to Frontend Team Lead at Stealth Startup within 3 months (2023)"
+  - "MSc Thesis: 'Measuring Cognitive Friction on Mobile E-Commerce Applications' (2020)"
+  - "Fleet C.O. & TCG YILDIRIM C.O. Appreciations ×3 (2010–2011)"
+
+languages:
+  Turkish: "Native"
+  English: "Fluent"
+  French: "Intermediate"
+  Russian: "Beginner"
